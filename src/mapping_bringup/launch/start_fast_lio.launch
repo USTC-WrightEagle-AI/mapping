@@ -1,0 +1,9 @@
+<launch>
+    <!-- Run FAST_LIO for MID360 -->
+    <!-- This assumes the bag file is being played separately or you can add rosbag play here -->
+    
+    <include file="$(find fast_lio)/launch/mapping_mid360.launch" />
+
+    <!-- Optional: Open RViz -->
+    <node launch-prefix="nice" pkg="rviz" type="rviz" name="rviz" args="-d $(find fast_lio)/rviz_cfg/loam_livox.rviz" />
+</launch>

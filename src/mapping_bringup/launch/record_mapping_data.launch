@@ -1,0 +1,11 @@
+<launch>
+    <!-- 1. Start Livox MID360 driver -->
+    <include file="$(find livox_ros_driver2)/launch_ROS1/msg_MID360.launch">
+    </include>
+
+    <!-- 2. Record ROS Bag -->
+    <!-- Records lidar and imu topics. Adjust path if necessary -->
+    <node pkg="rosbag" type="record" name="rosbag_record_pro" 
+          args="record -o $(env HOME)/mapping_data /livox/lidar /livox/imu" 
+          output="screen"/>
+</launch>

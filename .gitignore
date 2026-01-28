@@ -1,0 +1,25 @@
+# ROS
+devel/
+build/
+install/
+log/
+.catkin_workspace
+*.log
+*.bag
+*.pcd
+
+# Python
+__pycache__/
+*.py[cod]
+
+# C++
+*.swp
+*.o
+*.so
+
+# VS Code
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
